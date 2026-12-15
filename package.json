@@ -6,12 +6,10 @@
   "packageManager": "pnpm@10.28.0",
   "main": "src/index.ts",
   "types": "src/index.ts",
-  "files": ["src"],
-  "peerDependencies": {
-    "@digital-helper/core": "*"
-  },
+  "files": [
+    "src"
+  ],
   "devDependencies": {
-    "@digital-helper/core": "github:krishay-main/digital-helper#c22db731221d9c9bb5af0a443cdf8a66213557fe&path:/packages/core",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
   },
