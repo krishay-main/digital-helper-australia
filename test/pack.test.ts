@@ -1,6 +1,6 @@
 import { checkMessage, validatePack } from '@digital-helper/core';
 import { describe, expect, it } from 'vitest';
-import { australia } from './index';
+import { australia } from '../src/index';
 
 describe('australia pack', () => {
   it('is complete', () => {
