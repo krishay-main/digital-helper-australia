@@ -26,16 +26,15 @@ pnpm typecheck
 
 ## How the app gets this pack
 
-The main app lists this repo as a package, pinned to a version tag, in `apps/mobile/package.json`:
+The main app lists this repo as a package in `apps/mobile/package.json`, pinned to one exact commit:
 
 ```json
-"@digital-helper/country-au": "github:krishay-main/digital-helper-australia#v0.1.0"
+"@digital-helper/country-au": "github:krishay-main/digital-helper-australia#<commit id>"
 ```
 
 So a change here reaches the app only when you choose to send it:
 
-1. Change `src/index.ts` here, and check the tests pass.
-2. Give the change a version: bump `version` in `package.json` (for example to `0.2.0`), then make a tag with the same name (`v0.2.0`). On GitHub: **Releases → Draft a new release → Choose a tag → type v0.2.0 → Publish release**.
-3. In the main app, change `#v0.1.0` to `#v0.2.0` in `apps/mobile/package.json`, run `pnpm install`, and open a pull request.
+1. Change `src/index.ts` here. The **CI** check runs the tests; wait for it to go green.
+2. In the main app, put the new commit id after the `#` in `apps/mobile/package.json`, run `pnpm install`, and open a pull request.
 
-You can also just ask Claude: "release the Australia pack as v0.2.0 and update the app".
+Easiest: ask Claude to "send the latest Australia pack to the app".
