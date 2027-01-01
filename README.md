@@ -24,7 +24,7 @@ Needs Node 22 and pnpm 10.
 
 ```sh
 pnpm install
-pnpm test        # 4 tests
+pnpm test        # 5 tests
 pnpm typecheck
 ```
 
